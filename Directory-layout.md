@@ -1,4 +1,4 @@
-`
+<verbatim>
 lib\
   bin\
   doc\
@@ -23,4 +23,4 @@ app\
     adp\
     logging\
     notify\
-`
+<\verbatim>
