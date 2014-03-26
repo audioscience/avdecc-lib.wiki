@@ -3,12 +3,13 @@ This page records sign-offs for the **staging** branch prior to its merge into t
 Need to figure out the below table...
 
 | Staging commit ID | Build lib+app  | Background discovery  | cmdline commands |
-| | :------------: |:---------------:| -----:|
-| 07e6f52b77a33462ad29bb58b9d5ef3bf6696c92 | wlx      | wlx | wlx |
+| :--: | :------------: |:---------------:| -----:|
+| 07e6f52b77a33462ad29bb58b9d5ef3bf6696c92 | wlx | wlx | wlx |
 
 Key
 
 | code | meaning |
+| :--: | :------------: |
 | w | Windows environment not tested yet |
 | W | Windows environment tested and ok |
 | l | Linux environment not tested yet |
