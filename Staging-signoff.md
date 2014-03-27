@@ -3,7 +3,7 @@ This page records sign-offs for the **staging** branch prior to its merge into t
 Need to figure out the below table...
 
 | Staging commit ID | Description | Build lib+app  | Background discovery  | cmdline commands |
-| :--: | :--: | :------------: |:---------------:| -----:|
+| :--: | :--: | :------------: |:---------------:|:-----:|
 | 07e6f52b77a33462ad29bb58b9d5ef3bf6696c92 | throw-catch | WLx | wlx | wlx |
 
 Key
