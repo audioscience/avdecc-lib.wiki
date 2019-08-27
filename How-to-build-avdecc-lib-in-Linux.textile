@@ -1,8 +1,4 @@
 Assume the contents of this repository are in a folder named avdecc-lib.
-In: avdecc-lib/jdksavdecc-c/
-Do
-cmake .
-make -f Makefile
 Do
 aptitude install libpcap-dev
 aptitude install libreadline-dev
@@ -12,3 +8,5 @@ In: avdecc-lib/
 Do
 cmake .
 make -f Makefile
+
+An extra build step in jdksavdecc-c is not needed.
